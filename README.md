@@ -25,7 +25,7 @@ WhatNext is a "Zero-Cloud" indie project. Because the .exe is not digitally sign
 * **Privacy:** No data ever leaves your machine. No telemetry. No "phone home."
 
 ##  Need Invoicing?
-If you find that you need to turn these logs into professional PDFs, there is a **Full Version** available. It adds a local Invoicing Engine (multi-currency, custom branding, and history) for a one-time payment of £9.
+If you find that you need to turn these logs into professional PDFs, there is a **Full Version** available. It adds a local Invoicing Engine (multi-currency, custom branding, and history) for a one-time payment of £5.
 
 👉 **[View the Invoicing Version on Gumroad](https://trpn.gumroad.com/l/whatnext-tool)**
 
